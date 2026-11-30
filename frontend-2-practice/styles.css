@@ -1,0 +1,405 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Inter, Arial, sans-serif;
+    color: #222c27;
+    background-color: #f6f3ee;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+.container {
+    width: calc(100% - 96px);
+    max-width: 1104px;
+    margin: 0 auto;
+}
+
+.header {
+    background-color: #fff;
+}
+
+.header-content {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-name {
+    font-size: 27px;
+    font-weight: 700;
+    color: #275a46;
+    line-height: 31px;
+}
+
+.logo-caption {
+    font-size: 10px;
+    font-weight: 700;
+    color: #626c65;
+}
+
+.header-description {
+    color: #626c65;
+    font-size: 16px;
+    flex: 1;
+    text-align: center;
+    margin-right: 93px;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    border: 1px solid #d9ddd6;
+    border-radius: 9px;
+    background-color: #fff;
+    color: #275a46;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.button:hover {
+    background-color: #e2ebe4;
+}
+
+.home-button {
+    width: 148px;
+    height: 46px;
+}
+
+.main {
+    flex: 1;
+    min-height: 802px;
+    padding-top: 18px;
+    padding-bottom: 25px;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    padding-right: 10px;
+    margin-bottom: 34px;
+}
+
+.step {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    border: 1px solid #d9ddd6;
+    border-radius: 8px;
+    background-color: #fff;
+    color: #626c65;
+    font-size: 14px;
+}
+
+.current-step {
+    background-color: #e2ebe4;
+    border-color: #275a46;
+    color: #275a46;
+    font-weight: 700;
+}
+
+.title {
+    font-size: 32px;
+    line-height: 40px;
+    margin-bottom: 7px;
+}
+
+.description {
+    font-size: 17px;
+    line-height: 22px;
+    color: #626c65;
+    margin-bottom: 34px;
+}
+
+.booking {
+    display: grid;
+    grid-template-columns: 670fr 410fr;
+    gap: 24px;
+}
+
+.calendar, .time-panel {
+    background-color: #fff;
+    border: 1px solid #d9ddd6;
+    border-radius: 12px;
+    padding: 23px;
+    min-height: 446px;
+}
+
+.calendar {
+    padding-bottom: 14px;
+}
+
+.calendar-title {
+    font-size: 23px;
+    line-height: 29px;
+    margin-bottom: 0;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 10px;
+    padding-right: 16px;
+}
+
+.weekday {
+    text-align: center;
+    font-size: 15px;
+    font-weight: 700;
+    color: #626c65;
+    height: 26px;
+}
+
+.day {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 49px;
+    border: none;
+    border-radius: 8px;
+    background-color: #eeeae3;
+    color: #626c65;
+    font: inherit;
+    font-size: 17px;
+}
+
+.day:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+.available-day {
+    background-color: #e2ebe4;
+    color: #275a46;
+    cursor: pointer;
+}
+
+.available-day:hover {
+    background-color: #cbded1;
+}
+
+.day.selected, .time-slot.selected {
+    background-color: #275a46;
+    color: #fff;
+    font-weight: 700;
+}
+
+.day.selected:hover, .time-slot.selected:hover {
+    background-color: #1d4435;
+}
+
+.day:focus-visible, .button:focus-visible {
+    outline: 2px solid #275a46;
+    outline-offset: 2px;
+}
+
+.calendar-note {
+    font-size: 13px;
+    line-height: 17px;
+    color: #626c65;
+    margin-top: 17px;
+}
+
+.time-title {
+    font-size: 21px;
+    line-height: 26px;
+}
+
+.time-caption {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #626c65;
+}
+
+.time-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 10px;
+    margin-top: 26px;
+    padding-right: 4px;
+}
+
+.time-slot {
+    height: 52px;
+}
+
+.time-note {
+    margin-top: 42px;
+    font-size: 15px;
+    color: #626c65;
+}
+
+.busy-title {
+    font-size: 21px;
+    color: #b64239;
+    margin-top: 39px;
+}
+
+.busy-text {
+    color: #626c65;
+    font-size: 16px;
+    line-height: 22px;
+    margin-top: 18px;
+}
+
+.primary-button {
+    margin-top: 36px;
+    background-color: #275a46;
+    color: #fff;
+    border-color: #275a46;
+}
+
+.primary-button:hover {
+    background-color: #1d4435;
+}
+
+.back-button {
+    width: 150px;
+    margin-top: 0;
+}
+
+.footer {
+    background-color: #222c27;
+    color: #fff;
+}
+
+.footer-content {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer-name {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.footer-note {
+    font-size: 13px;
+    color: #cfd6d0;
+}
+
+.footer-hours {
+    font-size: 15px;
+}
+
+@media (max-width: 850px) {
+    .container {
+        width: calc(100% - 32px);
+    }
+
+    .header-description {
+        display: none;
+    }
+
+    .steps {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .booking {
+        grid-template-columns: 1fr;
+    }
+
+    .bottom-bar {
+        margin-top: 24px;
+    }
+}
+
+@media (max-width: 440px) {
+    .calendar, .time-panel {
+        padding: 15px;
+    }
+
+    .calendar-grid {
+        gap: 5px;
+        padding-right: 0;
+    }
+
+    .footer-content {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 12px 0;
+    }
+}
+
+.calendar-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 23px;
+}
+
+.month-navigation {
+    display: flex;
+    gap: 8px;
+}
+
+.month-button {
+    width: 36px;
+    height: 34px;
+    font-size: 24px;
+}
+
+.day:disabled, .button:disabled {
+    background-color: #eeeae3;
+    color: #989b96;
+    border-color: #d9ddd6;
+    cursor: default;
+}
+
+.time-slot:disabled {
+    text-decoration: line-through;
+}
+
+.bottom-bar {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 86px;
+}
+
+.selection {
+    flex: 1;
+    font-size: 16px;
+    color: #275a46;
+    font-weight: 700;
+}
+
+.next-button {
+    width: 150px;
+    margin-top: 0;
+}
+
+@media (max-width: 850px) {
+    .bottom-bar {
+        margin-top: 24px;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 440px) {
+    .selection {
+        flex-basis: 100%;
+        order: -1;
+    }
+    .calendar-title {
+        font-size: 19px;
+    }
+}

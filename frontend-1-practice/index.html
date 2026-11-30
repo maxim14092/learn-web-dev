@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Выбор даты и времени - СВОЙ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <div class="logo-name">СВОЙ</div>
+                <div class="logo-caption">БАРБЕРШОП</div>
+            </div>
+            <p class="header-description">Мужские стрижки и уход</p>
+            <button class="button home-button" type="button">На главную</button>
+        </div>
+    </header>
+
+    <main class="container main">
+        <nav class="steps" aria-label="Этапы записи">
+            <span class="step">1. Главная</span>
+            <span class="step">2. Мастер</span>
+            <span class="step">3. Услуга</span>
+            <span class="step current-step" aria-current="step">4. Дата и время</span>
+            <span class="step">5. Контакты</span>
+            <span class="step">6. Подтверждение</span>
+        </nav>
+
+        <input class="choice" type="radio" name="day" id="day8" checked aria-label="8 декабря">
+        <input class="choice" type="radio" name="day" id="day9" aria-label="9 декабря">
+
+        <h1 class="title">Выберите дату и время</h1>
+        <p class="description available-description">Выберите день, затем нажмите на свободное время.</p>
+        <p class="description busy-description">Выбран день, в который все места заняты.</p>
+
+        <div class="booking">
+            <section class="calendar">
+                <h2 class="calendar-title">Декабрь 2026</h2>
+                <div class="calendar-grid">
+                    <span class="weekday">Пн</span>
+                    <span class="weekday">Вт</span>
+                    <span class="weekday">Ср</span>
+                    <span class="weekday">Чт</span>
+                    <span class="weekday">Пт</span>
+                    <span class="weekday">Сб</span>
+                    <span class="weekday">Вс</span>
+                    <span class="empty-day" aria-hidden="true"></span>
+                    <button class="day" type="button" disabled>1</button>
+                    <button class="day" type="button" disabled>2</button>
+                    <button class="day" type="button" disabled>3</button>
+                    <button class="day" type="button" disabled>4</button>
+                    <button class="day" type="button" disabled>5</button>
+                    <button class="day" type="button" disabled>6</button>
+                    <button class="day" type="button" disabled>7</button>
+                    <label class="day available-day" for="day8">8</label>
+                    <label class="day available-day" for="day9">9</label>
+                    <button class="day" type="button" disabled>10</button>
+                    <button class="day" type="button" disabled>11</button>
+                    <button class="day" type="button" disabled>12</button>
+                    <button class="day" type="button" disabled>13</button>
+                    <button class="day" type="button" disabled>14</button>
+                    <button class="day" type="button" disabled>15</button>
+                    <button class="day" type="button" disabled>16</button>
+                    <button class="day" type="button" disabled>17</button>
+                    <button class="day" type="button" disabled>18</button>
+                    <button class="day" type="button" disabled>19</button>
+                    <button class="day" type="button" disabled>20</button>
+                    <button class="day" type="button" disabled>21</button>
+                    <button class="day" type="button" disabled>22</button>
+                    <button class="day" type="button" disabled>23</button>
+                    <button class="day" type="button" disabled>24</button>
+                    <button class="day" type="button" disabled>25</button>
+                    <button class="day" type="button" disabled>26</button>
+                    <button class="day" type="button" disabled>27</button>
+                    <button class="day" type="button" disabled>28</button>
+                    <button class="day" type="button" disabled>29</button>
+                    <button class="day" type="button" disabled>30</button>
+                    <button class="day" type="button" disabled>31</button>
+                </div>
+                <p class="calendar-note">Доступные для примера дни: 8 и 9 декабря.</p>
+            </section>
+
+            <section class="time-panel free-panel">
+                <h2 class="time-title">8 декабря, вторник</h2>
+                <p class="time-caption">Свободные слоты</p>
+                <div class="time-grid">
+                    <input class="choice" type="radio" name="time" id="time1">
+                    <label class="button time-slot" for="time1">10:00</label>
+                    <input class="choice" type="radio" name="time" id="time2">
+                    <label class="button time-slot" for="time2">11:30</label>
+                    <input class="choice" type="radio" name="time" id="time3">
+                    <label class="button time-slot" for="time3">13:00</label>
+                    <input class="choice" type="radio" name="time" id="time4">
+                    <label class="button time-slot" for="time4">15:00</label>
+                    <input class="choice" type="radio" name="time" id="time5">
+                    <label class="button time-slot" for="time5">16:30</label>
+                    <input class="choice" type="radio" name="time" id="time6">
+                    <label class="button time-slot" for="time6">18:00</label>
+                </div>
+                <p class="time-note">Нажмите на время, чтобы продолжить.</p>
+            </section>
+
+            <section class="time-panel busy-panel">
+                <h2 class="time-title">9 декабря, среда</h2>
+                <h3 class="busy-title">Нет свободных слотов</h3>
+                <p class="busy-text">На этот день все записи заняты. Выберите другую дату.</p>
+                <label class="button primary-button" for="day8">Выбрать 8 декабря</label>
+            </section>
+        </div>
+        <button class="button back-button" type="button">Назад</button>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <p class="footer-name">СВОЙ / Барбершоп</p>
+                <p class="footer-note">Ярославль</p>
+            </div>
+            <p class="footer-hours">Ежедневно 10:00–21:00</p>
+        </div>
+    </footer>
+</body>
+</html>

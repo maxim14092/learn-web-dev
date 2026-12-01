@@ -28,88 +28,38 @@
             <span class="step">6. Подтверждение</span>
         </nav>
 
-        <input class="choice" type="radio" name="day" id="day8" checked aria-label="8 декабря">
-        <input class="choice" type="radio" name="day" id="day9" aria-label="9 декабря">
-
         <h1 class="title">Выберите дату и время</h1>
-        <p class="description available-description">Выберите день, затем нажмите на свободное время.</p>
-        <p class="description busy-description">Выбран день, в который все места заняты.</p>
+        <p class="description" id="description">
+            Выберите день, затем нажмите на свободное время.
+        </p>
 
         <div class="booking">
             <section class="calendar">
-                <h2 class="calendar-title">Декабрь 2026</h2>
-                <div class="calendar-grid">
-                    <span class="weekday">Пн</span>
-                    <span class="weekday">Вт</span>
-                    <span class="weekday">Ср</span>
-                    <span class="weekday">Чт</span>
-                    <span class="weekday">Пт</span>
-                    <span class="weekday">Сб</span>
-                    <span class="weekday">Вс</span>
-                    <span class="empty-day" aria-hidden="true"></span>
-                    <button class="day" type="button" disabled>1</button>
-                    <button class="day" type="button" disabled>2</button>
-                    <button class="day" type="button" disabled>3</button>
-                    <button class="day" type="button" disabled>4</button>
-                    <button class="day" type="button" disabled>5</button>
-                    <button class="day" type="button" disabled>6</button>
-                    <button class="day" type="button" disabled>7</button>
-                    <label class="day available-day" for="day8">8</label>
-                    <label class="day available-day" for="day9">9</label>
-                    <button class="day" type="button" disabled>10</button>
-                    <button class="day" type="button" disabled>11</button>
-                    <button class="day" type="button" disabled>12</button>
-                    <button class="day" type="button" disabled>13</button>
-                    <button class="day" type="button" disabled>14</button>
-                    <button class="day" type="button" disabled>15</button>
-                    <button class="day" type="button" disabled>16</button>
-                    <button class="day" type="button" disabled>17</button>
-                    <button class="day" type="button" disabled>18</button>
-                    <button class="day" type="button" disabled>19</button>
-                    <button class="day" type="button" disabled>20</button>
-                    <button class="day" type="button" disabled>21</button>
-                    <button class="day" type="button" disabled>22</button>
-                    <button class="day" type="button" disabled>23</button>
-                    <button class="day" type="button" disabled>24</button>
-                    <button class="day" type="button" disabled>25</button>
-                    <button class="day" type="button" disabled>26</button>
-                    <button class="day" type="button" disabled>27</button>
-                    <button class="day" type="button" disabled>28</button>
-                    <button class="day" type="button" disabled>29</button>
-                    <button class="day" type="button" disabled>30</button>
-                    <button class="day" type="button" disabled>31</button>
+                <div class="calendar-heading">
+                    <h2 class="calendar-title" id="month-title"></h2>
+                    <div class="month-navigation">
+                        <button class="button month-button" id="prev-month" type="button"
+                                aria-label="Предыдущий месяц">‹</button>
+                        <button class="button month-button" id="next-month" type="button"
+                                aria-label="Следующий месяц">›</button>
+                    </div>
                 </div>
-                <p class="calendar-note">Доступные для примера дни: 8 и 9 декабря.</p>
-            </section>
 
-            <section class="time-panel free-panel">
-                <h2 class="time-title">8 декабря, вторник</h2>
-                <p class="time-caption">Свободные слоты</p>
-                <div class="time-grid">
-                    <input class="choice" type="radio" name="time" id="time1">
-                    <label class="button time-slot" for="time1">10:00</label>
-                    <input class="choice" type="radio" name="time" id="time2">
-                    <label class="button time-slot" for="time2">11:30</label>
-                    <input class="choice" type="radio" name="time" id="time3">
-                    <label class="button time-slot" for="time3">13:00</label>
-                    <input class="choice" type="radio" name="time" id="time4">
-                    <label class="button time-slot" for="time4">15:00</label>
-                    <input class="choice" type="radio" name="time" id="time5">
-                    <label class="button time-slot" for="time5">16:30</label>
-                    <input class="choice" type="radio" name="time" id="time6">
-                    <label class="button time-slot" for="time6">18:00</label>
-                </div>
-                <p class="time-note">Нажмите на время, чтобы продолжить.</p>
-            </section>
+                <div class="calendar-grid" id="calendar-grid" aria-label="Календарь"></div>
+			</section>
 
-            <section class="time-panel busy-panel">
-                <h2 class="time-title">9 декабря, среда</h2>
-                <h3 class="busy-title">Нет свободных слотов</h3>
-                <p class="busy-text">На этот день все записи заняты. Выберите другую дату.</p>
-                <label class="button primary-button" for="day8">Выбрать 8 декабря</label>
+            <section class="time-panel">
+                <h2 class="time-title" id="time-title"></h2>
+                <div id="time-content"></div>
             </section>
         </div>
-        <button class="button back-button" type="button">Назад</button>
+
+        <div class="bottom-bar">
+            <button class="button back-button" type="button">Назад</button>
+            <p class="selection" id="selection"></p>
+            <button class="button next-button" id="next-step" type="button" disabled>Далее</button>
+        </div>
+        <p class="next-message" id="next-message" aria-live="polite"></p>
     </main>
 
     <footer class="footer">
@@ -121,5 +71,7 @@
             <p class="footer-hours">Ежедневно 10:00–21:00</p>
         </div>
     </footer>
+
+    <script src="script.js" defer></script>
 </body>
 </html>

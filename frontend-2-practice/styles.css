@@ -403,3 +403,22 @@ h1, h2, h3, p {
         font-size: 19px;
     }
 }
+
+
+/* Дополнительные стили для динамического календаря */
+.day.available-day {
+    cursor: pointer;
+}
+
+.day.other-month {
+    background-color: transparent;
+    color: #b7bab5;
+    cursor: default;
+}
+
+.next-message {
+    min-height: 20px;
+    margin-top: 12px;
+    color: #275a46;
+    font-size: 14px;
+}

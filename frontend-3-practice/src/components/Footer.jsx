@@ -4,7 +4,7 @@ export default function Footer() {
                 <div className="container footer-content">
                 <div className="footer-info">
                     <p className="footer-name">СВОЙ / Барбершоп</p>
-                    <p className="footer-note">Учебный проект • Ярославль</p>
+                    <p className="footer-note">Ярославль</p>
                 </div>
                 <p className="footer-hours">Ежедневно 10:00–21:00</p>
             </div>
